@@ -1,4 +1,6 @@
-**Bitacora-SistemasOperativos **
+                                                  #  **Bitacora-SistemasOperativos **
+***
+
 ![Imagen1](https://www.hostgator.mx/blog/wp-content/uploads/2019/08/comandos-basicos-linux-primeros-pasos-blog-hostgator.png)
 
 * **ls**: Lista contenido del directorio (ls -l/ usr / bin).
