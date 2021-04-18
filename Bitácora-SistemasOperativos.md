@@ -17,6 +17,30 @@
 * **kill**: Matar un proceso(kill -9 2940 /kill 1234).
 * **find**: Encuentra archivos (find .-name ".abc").
 * **locate**: Localizar un archivo (locate -i notas).
+* **cp archivo1 archivo2**: Copia archivo1 como archivo2 manteniendo el original.
+* **cp archivo /directorio**: Copia archivo en directorio manteniendo el nombre.
+* **rm archivo**:Borra archivo.
+* **rm -rf directorio**:Borra el directorio y lo que tenga sin confirmacion.
+* **pwd**:Visualiza el directorio actual de trabajo.
+* **passwd**:Cambia contraseña de usuario.
+* **mkdir directorio**:Crea un nuevo directorio.
+* **chown**:Da permisos de acceso ej www-data:www-data.
+* **chmod **:Da permisos de lectura y escritura a los archivos y carpetas.
+* **nano archivo**:Permite editar el contenido del archivo.
+* **df -h**:Muestra las unidades de almacenamiento.
+* **fdisk -l**:Muestra información de disco.
+* **cat archivo**:Despliega la información que contiene un archivo.
+* **sudo ufw allow 22**: Habilita el puerto 22
+* **sudo ufw enable**: habilita el firewall
+* **sudo apt install wget apt-transport-https software-properties-common**: Pra instalar webmin
+* **wget -q http://www.webmin.com/jcameron-key.asc -O- | sudo apt-key add -**:
+* **sudo add-apt-repository "deb [arch=amd64] http://download.webmin.com/download/repositorysarge contrib**:
+* **sudo systemctl status webmin**: Estado del webmin.
+* **sudo ufw allow 10000/tcp**: Habilitar puerto y protocolo.
+* **sudo apt install -y vsftpd**:Intalar servidor ftp.
+* **systemctl status vsftpd**: Verificar que este corriendo el servicio vsftpd.
+
+
 
 
 
