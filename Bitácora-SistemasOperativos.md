@@ -39,6 +39,15 @@
 * **sudo ufw allow 10000/tcp**: Habilitar puerto y protocolo.
 * **sudo apt install -y vsftpd**:Instalar servidor ftp.
 * **systemctl status vsftpd**: Verificar que este corriendo el servicio vsftpd.
+* **ENTORNO GRAFICO**
+* **sudo apt install xfce4**: nos permite instalar cfce4
+* **sudo apt install x11vnc**: nos permite acceder de manera remota con interface grafica.
+* **FIREWALL**
+* **sudo ufw default deny incoming y sudo ufw default allow outgoing**: Ajustes predeterminados de los puertos.
+* **sudo apt-get install apache2**: nos permite instalar el servidor web apache.
+** **sudo apt-get install mysql-server**: nos permite instalar MySQL
+* **sudo service mysql start**: Inicia el servicio MySQL.
+
 
 
 
